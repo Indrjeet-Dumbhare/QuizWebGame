@@ -1,0 +1,37 @@
+trick-castle/
+│
+├── index.html                # Main HTML file
+├── main.js                   # Game bootstrap: init Kaplay & register scenes
+├── package.json
+│
+├── /scenes/                  # Each game state in its own file
+│   ├── menu.js               # Start screen
+│   ├── gameOver.js           # Game over screen
+│   ├── level1.js             # First level
+│   ├── level2.js             # Second level (later)
+│   └── victory.js            # Victory screen
+│
+├── /entities/                # Reusable game objects
+│   ├── player.js             # Player creation & movement logic
+│   ├── trap.js               # Traps & hazards
+│   └── door.js               # Exit door logic
+│
+├── /assets/                  # Images, audio, fonts
+│   ├── sprites/
+│   │    ├── player.png
+│   │    ├── trap.png
+│   │    └── door.png
+│   ├── tiles/
+│   │    └── castle_tiles.png
+│   └── audio/
+│        ├── theme.mp3
+│        └── click.wav
+│
+├── /levels/                  # Level layout & puzzle data
+│   ├── level1.json
+│   ├── level2.json
+│   └── ...
+│
+└── /utils/                   # Helper functions
+    ├── collision.js
+    └── random.js
